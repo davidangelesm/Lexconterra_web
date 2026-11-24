@@ -98,12 +98,12 @@ export const practices = [
     description:
       "Ofrecemos asesoramiento jurídico-tributario y servicios contables orientados al adecuado cumplimiento de las obligaciones fiscales y empresariales. Ayudamos a prevenir contingencias, atender requerimientos de la Administración Tributaria y mantener una gestión contable organizada y conforme a la normativa vigente.",
     services: [
-      "Asesoramiento tributario para personas naturales y empresas.",
-      "Declaración y cumplimiento de obligaciones tributarias.",
-      "Atención de fiscalizaciones y requerimientos de SUNAT.",
-      "Reclamaciones, apelaciones y procedimientos tributarios.",
-      "Servicios de contabilidad empresarial y elaboración de estados financieros.",
-      "Planeamiento tributario y prevención de contingencias fiscales.",
+      "Asesoría tributaria, planeamiento fiscal y prevención de contigencias.",
+      "Contabilidad empresarial, declaraciones tributarias y estados financieros.",
+      "Fiscalizaciones, reclamaciones y apelaciones ante SUNAT y el Tribunal Fiscal.",
+      "Auditoría integral: financiera, operativa, forense y tributaria.",
+      "Peritaje contable integral: penal, civil, laboral, arbitral y actuaciones vinculadas a la Contraloría.",
+      "Gestión de riesgos y compliance: cumplimiento normativo, prevención de lavado de activos y evaluación de incrementos patrimoniales no justificados.",
     ],
   },
   {

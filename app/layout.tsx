@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Brand, WhatsAppButton } from "@/components/ui";
@@ -47,6 +48,17 @@ export default function RootLayout({
         <Footer />
         <WhatsAppButton />
       </body>
+      <Script
+        src="https://www.googletagmanager.com/gtm.js?id=GTM-WRZ82K76"
+        strategy="afterInteractive"
+      />
+      <Script id="google-analytics" strategy="afterInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        `}
+      </Script>
     </html>
   );
 }
